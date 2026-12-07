@@ -201,13 +201,13 @@ export const BUILDER_DETAILS: BuilderDetail[] = [
   },
   {
     slug: "mintmcp",
-    name: "MintMCP",
-    url: "https://mintmcp.com",
+    name: "Mintive (formerly MintMCP)",
+    url: "https://mintive.com",
     tagline: "Enterprise governance for AI agents and MCP servers",
     conformanceLevel: "Core",
     verifiedDate: "April 2026",
     about:
-      "MintMCP is an enterprise governance platform built specifically for AI agents and MCP servers. It provides a centralized control plane for managing, monitoring, and securing the growing ecosystem of MCP-connected agents in enterprise environments.",
+      "Mintive (formerly MintMCP) is an enterprise governance platform built specifically for AI agents and MCP servers. It provides a centralized control plane for managing, monitoring, and securing the growing ecosystem of MCP-connected agents in enterprise environments.",
     capabilities: [
       "Pre-execution interception for all MCP server actions",
       "Session and task context accumulation",
@@ -217,7 +217,7 @@ export const BUILDER_DETAILS: BuilderDetail[] = [
       "Cryptographic identity binding for agents and MCP sessions",
     ],
     architecture:
-      "MintMCP enforces AARM requirements through a centralized MCP governance layer that sits between agent clients and the MCP servers they access. Every tool call is intercepted pre-execution, evaluated against accumulated session context and policy, and logged with a tamper-evident receipt before the action is allowed to proceed.",
+      "Mintive (formerly MintMCP) enforces AARM requirements through a centralized MCP governance layer that sits between agent clients and the MCP servers they access. Every tool call is intercepted pre-execution, evaluated against accumulated session context and policy, and logged with a tamper-evident receipt before the action is allowed to proceed.",
     requirements: [
       { id: "R1", title: "Pre-execution interception", status: "pass" },
       { id: "R2", title: "Context accumulation", status: "pass" },
@@ -234,7 +234,7 @@ export const BUILDER_DETAILS: BuilderDetail[] = [
       { label: "Verified", value: "April 2026" },
     ],
     contact: [
-      { label: "Website", value: "mintmcp.com", href: "https://mintmcp.com" },
+      { label: "Website", value: "mintive.com", href: "https://mintive.com" },
     ],
   },
 ];

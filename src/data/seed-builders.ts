@@ -149,8 +149,8 @@ const RAW: Seed[] = [
   },
   {
     slug: "mintmcp",
-    name: "MintMCP",
-    website: "https://mintmcp.com",
+    name: "Mintive (formerly MintMCP)",
+    website: "https://mintive.com",
     description: "Enterprise governance platform for AI agents and MCP servers.",
     category: "MCP / tool / API gateway",
     surfaces: ["MCP"],
